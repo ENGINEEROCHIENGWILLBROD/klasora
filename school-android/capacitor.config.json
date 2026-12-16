@@ -4,8 +4,8 @@
   "webDir": "www",
   "backgroundColor": "#101b32",
   "server": {
-    "url": "https://wambuapeter6161-lab.github.io/klasora/",
-    "allowNavigation": ["wambuapeter6161-lab.github.io"]
+    "url": "https://engineerochiengwillbrod.github.io/klasora/",
+    "allowNavigation": ["engineerochiengwillbrod.github.io"]
   },
   "android": {
     "allowMixedContent": false
