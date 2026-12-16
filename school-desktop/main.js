@@ -14,7 +14,7 @@ function createWindow() {
   });
   Menu.setApplicationMenu(null);
   win.maximize();
-  const LIVE = 'https://wambuapeter6161-lab.github.io/klasora-main/';
+  const LIVE = 'https://engineerochiengwillbrod.github.io/klasora/';
   const offline = () => win.loadFile(path.join(__dirname, 'app', 'index.html'));
   win.webContents.on('did-fail-load', (e, code, desc, url, isMainFrame) => {
     if (isMainFrame && code !== -3 && url.startsWith(LIVE)) offline();
