@@ -19,6 +19,9 @@ function createWindow() {
   win.webContents.on('did-fail-load', (e, code, desc, url, isMainFrame) => {
     if (isMainFrame && code !== -3 && url.startsWith(LIVE)) offline();
   });
+  win.webContents.on('did-navigate', (e, url, httpResponseCode) => {
+    if (url.startsWith(LIVE) && httpResponseCode >= 400) offline();
+  });
   win.loadURL(LIVE);
   win.webContents.setWindowOpenHandler(({ url }) => {
     shell.openExternal(url);
