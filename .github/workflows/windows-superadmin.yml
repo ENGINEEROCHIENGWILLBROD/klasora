@@ -27,8 +27,8 @@ jobs:
           cp superadmin.html superadmin-desktop/app/index.html
           cp superadmin.css superadmin.js klasora-icon.svg superadmin-desktop/app/
           cp -r assets superadmin-desktop/app/assets 2>/dev/null || true
-          cp superadmin-desktop/icon.ico superadmin-desktop/app/klasora.ico
-          cp superadmin-desktop/icon.ico superadmin-desktop/build/icon.ico
+          cp school-desktop/icon.ico superadmin-desktop/app/klasora.ico
+          cp school-desktop/icon.ico superadmin-desktop/build/icon.ico
 
       - name: Install dependencies
         working-directory: superadmin-desktop
