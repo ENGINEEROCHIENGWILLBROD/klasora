@@ -8,13 +8,13 @@ function createWindow() {
     minWidth: 1000,
     minHeight: 650,
     backgroundColor: '#101b32',
-    title: 'Klasora School System',
+    title: 'Klasora Super Admin',
     icon: path.join(__dirname, 'app', 'klasora.ico'),
     webPreferences: { contextIsolation: true, nodeIntegration: false }
   });
   Menu.setApplicationMenu(null);
   win.maximize();
-  const LIVE = 'https://engineerochiengwillbrod.github.io/klasora/';
+  const LIVE = 'https://engineerochiengwillbrod.github.io/klasora/superadmin/';
   const offline = () => win.loadFile(path.join(__dirname, 'app', 'index.html'));
   win.webContents.on('did-fail-load', (e, code, desc, url, isMainFrame) => {
     if (isMainFrame && code !== -3 && url.startsWith(LIVE)) offline();

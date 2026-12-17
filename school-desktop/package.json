@@ -1,7 +1,7 @@
 {
-  "name": "klasora-school-system",
+  "name": "klasora-super-admin",
   "version": "1.0.0",
-  "description": "Klasora School System for Windows",
+  "description": "Klasora Super Admin for Windows",
   "author": "Willbrod Labs",
   "main": "main.js",
   "devDependencies": {
@@ -9,8 +9,8 @@
     "electron-builder": "^25.1.8"
   },
   "build": {
-    "appId": "com.willbrodlabs.klasora.school",
-    "productName": "Klasora School System",
+    "appId": "com.willbrodlabs.klasora.superadmin",
+    "productName": "Klasora Super Admin",
     "files": ["main.js", "app/**"],
     "win": {
       "target": "nsis",
@@ -19,7 +19,7 @@
     "nsis": {
       "oneClick": false,
       "allowToChangeInstallationDirectory": true,
-      "artifactName": "Klasora-School-System-Setup.exe"
+      "artifactName": "Klasora-Super-Admin-Setup.exe"
     }
   }
 }
