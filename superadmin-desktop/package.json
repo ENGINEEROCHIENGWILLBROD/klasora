@@ -1,0 +1,25 @@
+{
+  "name": "klasora-super-admin",
+  "version": "1.0.0",
+  "description": "Klasora Super Admin for Windows",
+  "author": "Willbrod Labs",
+  "main": "main.js",
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.willbrodlabs.klasora.superadmin",
+    "productName": "Klasora Super Admin",
+    "files": ["main.js", "app/**"],
+    "win": {
+      "target": "nsis",
+      "icon": "build/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "artifactName": "Klasora-Super-Admin-Setup.exe"
+    }
+  }
+}
